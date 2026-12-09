@@ -15,3 +15,7 @@ This package contains the approved interactive brand identity page and the accom
 4. Open the published Pages URL after deployment completes.
 
 The page is self-contained and includes its embedded imagery; the `assets/` folder preserves the accompanying original visual files as a separate collection.
+
+
+## Logo update
+The logo section now includes the approved white/blush background system, primary/secondary/icon size guidance, and use examples. The standalone reference board is in `assets/velune-logo-usage-guidelines.png`.
